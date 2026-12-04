@@ -1,6 +1,11 @@
 h1 {
     color: blue;
 }
+
+body{
+    margin: 0px;
+    background-color:aquamarine;
+}
 .card{
     text-align: center;
     border-style: solid;
@@ -11,6 +16,7 @@ h1 {
     width: 400px;
     margin-left: auto;
     margin-right: auto;
+    margin-top: 50px;
 }
 .card img{
     width: 100%;
@@ -20,9 +26,29 @@ h1 {
     padding: 10px;
     width: 70%;
     margin-bottom: 15px;
+    border-radius: 12px;
 }
 
 .card button:hover{
     background-color :burlywood;
     cursor: pointer;
+}
+
+.navbar{
+    align-items: center;
+    background-color: burlywood;
+    padding: 12px;
+    text-align: center;
+    border: 2px solid red;
+}
+
+.navbar a{
+    color: black;
+    padding: 10px;
+    text-decoration: none;
+    font-size: 22px;
+}
+
+.navbar a:hover{
+    font-weight: bold;
 }
